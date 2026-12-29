@@ -1,5 +1,12 @@
 [
   {
+    "name": "Portier",
+    "url": "https://portier.ninggiangboy.com/",
+    "source": "https://github.com/ninggiangboy/Portier",
+    "description": "A macOS menu bar app that shows which project and which coding agent opened each port, and helps you stop the servers they left running.",
+    "stack": ["Swift", "SwiftUI", "macOS"]
+  },
+  {
     "name": "HBO Min",
     "url": "https://hbo-min.ninggiangboy.com/",
     "source": "https://github.com/ninggiangboy/HBO-Min-for-Mac",
