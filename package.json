@@ -1,0 +1,9 @@
+{
+  "name": "ninggiangboy-com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "pnpm build && cf deploy ./public"
+  }
+}
