@@ -1,5 +1,12 @@
 [
   {
+    "name": "HBO Min",
+    "url": "https://hbo-min.ninggiangboy.com/",
+    "source": "https://github.com/ninggiangboy/HBO-Min-for-Mac",
+    "description": "A native macOS client for HBO Max: browse and watch in an app instead of a browser tab. Unofficial; you need your own subscription.",
+    "stack": ["Swift", "SwiftUI", "macOS"]
+  },
+  {
     "name": "concert-seat-view",
     "url": "https://concert-seat-view.ninggiangboy.com/",
     "source": "https://github.com/ninggiangboy/concert-seat-view",
