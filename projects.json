@@ -7,7 +7,7 @@
     "stack": ["Swift", "SwiftUI", "macOS"]
   },
   {
-    "name": "concert-seat-view",
+    "name": "Concert Seat View",
     "url": "https://concert-seat-view.ninggiangboy.com/",
     "source": "https://github.com/ninggiangboy/concert-seat-view",
     "description": "Pick a seat at National Stadium Singapore and see the show from it, in 3D. A browser-only prototype; no real tickets are sold.",
