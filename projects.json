@@ -1,5 +1,12 @@
 [
   {
+    "name": "Catcur",
+    "url": "https://catcur.ninggiangboy.com/",
+    "source": "https://github.com/ninggiangboy/Catcur",
+    "description": "A macOS menu bar app with a sticker cat that runs after the pointer over every app. It asks for no permissions and makes no network connections.",
+    "stack": ["Swift", "AppKit", "macOS"]
+  },
+  {
     "name": "Portier",
     "url": "https://portier.ninggiangboy.com/",
     "source": "https://github.com/ninggiangboy/Portier",
